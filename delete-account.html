@@ -1,39 +1,51 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Delete Your HaziriHub Account</title>
-<meta name="description" content="Request deletion of your HaziriHub account and associated app data.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete Your HaziriHub Account</title><meta name="description" content="Request deletion of your HaziriHub account and associated app data.">
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:#f6f7fb;color:#182033;line-height:1.7}
-main{max-width:760px;margin:0 auto;padding:40px 20px 56px}
-.card{background:#fff;border:1px solid #e6e8f0;border-radius:20px;padding:36px;box-shadow:0 12px 35px rgba(24,32,51,.06)}
-.badge{display:inline-block;padding:5px 11px;border-radius:999px;background:#f0eaff;color:#6d28d9;font-size:13px;font-weight:700}
-h1{margin:16px 0 12px;font-size:clamp(29px,5vw,40px);line-height:1.15;letter-spacing:-.03em}
-p{font-size:16px;margin:12px 0}
-a{color:#6d28d9;text-underline-offset:3px}
-.button{display:inline-block;margin:14px 0 6px;padding:12px 18px;border-radius:12px;background:#7c3aed;color:#fff;font-weight:700;text-decoration:none}
-.note{margin-top:24px;padding:16px 18px;border-radius:14px;background:#f8f7ff;border:1px solid #e9e2ff}
-@media(max-width:640px){main{padding:20px 14px 36px}.card{padding:24px 20px;border-radius:16px}}
-</style>
-</head>
-<body>
-<main>
-<article class="card">
-<span class="badge">HaziriHub</span>
-<h1>Delete Your Account</h1>
-<p>HaziriHub is developed by Himanshu Kumawat.</p>
-<p>To request deletion of your HaziriHub account and associated app data, email us from the Google email address used in the app.</p>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#eef0ff;line-height:1.75;background:#060714;background-image:radial-gradient(900px 500px at 15% -5%,rgba(124,58,237,.45),transparent 60%),radial-gradient(800px 450px at 90% 0%,rgba(37,99,235,.35),transparent 55%),radial-gradient(700px 500px at 50% 110%,rgba(168,85,247,.25),transparent 60%);background-attachment:fixed;min-height:100vh}
+a{color:#c4b5fd;text-underline-offset:3px}a:hover{color:#fff}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 64px}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 18px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.06);backdrop-filter:blur(16px);border-radius:18px;position:sticky;top:14px;z-index:5}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.02em}
+.logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#7c3aed,#2563eb);box-shadow:0 10px 30px rgba(124,58,237,.45);font-size:20px}
+.navlink{font-size:14px;font-weight:700;text-decoration:none;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12)}
+.hero{text-align:center;padding:64px 10px 34px}
+.badge{display:inline-block;padding:7px 14px;border-radius:999px;background:rgba(124,58,237,.18);border:1px solid rgba(167,139,250,.45);color:#ddd6fe;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase}
+h1{margin:20px auto 14px;font-size:clamp(42px,7vw,72px);line-height:1.02;letter-spacing:-.045em;max-width:760px}
+.grad{background:linear-gradient(90deg,#fff,#c4b5fd 45%,#93c5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:#b8bdd6;max-width:680px;margin:0 auto;font-size:18px}
+.meta{margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.pill{padding:8px 13px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);color:#dbe1ff;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0}
+.mini{padding:22px;border-radius:20px;background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.12)}
+.mini .ic{font-size:24px}.mini h3{margin:10px 0 6px;font-size:17px}.mini p{margin:0;color:#b8bdd6;font-size:15px}
+.panel{background:rgba(13,15,35,.78);border:1px solid rgba(255,255,255,.12);border-radius:28px;padding:14px 34px 34px;box-shadow:0 30px 80px rgba(0,0,0,.45);backdrop-filter:blur(18px)}
+section{padding:26px 0;border-bottom:1px solid rgba(255,255,255,.09)}section:last-child{border-bottom:0}
+h2{margin:0 0 10px;font-size:24px;letter-spacing:-.02em;display:flex;align-items:center;gap:12px}
+.num{flex:0 0 auto;width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:15px;background:linear-gradient(135deg,rgba(124,58,237,.9),rgba(37,99,235,.9))}
+p,li{color:#c9cee6;font-size:16.5px}p{margin:10px 0}ul{margin:10px 0;padding-left:22px}li{margin:8px 0}strong{color:#fff}
+.contact{margin-top:8px;padding:24px;border-radius:20px;background:linear-gradient(135deg,rgba(124,58,237,.28),rgba(37,99,235,.20));border:1px solid rgba(167,139,250,.4)}
+.button{display:inline-block;margin:14px 0 6px;padding:14px 22px;border-radius:14px;background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;font-weight:800;text-decoration:none;box-shadow:0 14px 34px rgba(124,58,237,.4)}
+.button:hover{filter:brightness(1.12)}
+footer{text-align:center;color:#8b91ad;padding:28px 10px 0;font-size:14px}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:24px 0}
+.step{padding:22px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12)}
+.step b{display:block;font-size:28px;background:linear-gradient(90deg,#c4b5fd,#93c5fd);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(max-width:720px){.cards,.steps{grid-template-columns:1fr}.panel{padding:8px 20px 26px}.hero{padding-top:42px}nav{top:8px}}
+</style></head><body><div class="wrap">
+<nav><div class="brand"><span class="logo">H</span>HaziriHub</div><a class="navlink" href="index.html">Privacy Policy</a></nav>
+<header class="hero"><span class="badge">Account Deletion</span>
+<h1>Delete your account,<br><span class="grad">whenever you choose.</span></h1>
+<p class="sub">HaziriHub is developed by Himanshu Kumawat. Send one email from your registered Google email and we will process your deletion request.</p></header>
+<div class="steps">
+<div class="step"><b>01</b><h3>Email us</h3><p>Use the Google email address you used in the app.</p></div>
+<div class="step"><b>02</b><h3>We verify</h3><p>We confirm the request belongs to your account.</p></div>
+<div class="step"><b>03</b><h3>Data deleted</h3><p>Account and attendance data are deleted within 30 days.</p></div></div>
+<main class="panel"><section>
+<h2><span class="num">✉</span>Send deletion request</h2>
+<p>Email: <a href="mailto:hazirihub@gmail.com">hazirihub@gmail.com</a><br>Subject: HaziriHub account deletion request</p>
 <p><a class="button" href="mailto:hazirihub@gmail.com?subject=HaziriHub%20account%20deletion%20request">Email deletion request</a></p>
-<p>Email: <a href="mailto:hazirihub@gmail.com">hazirihub@gmail.com</a><br>
-Subject: HaziriHub account deletion request</p>
-<div class="note">
-<p>After we verify the request, we will delete your account and attendance data from Firebase within 30 days. Records that must be kept for legal, tax or financial reasons may be retained for the period required by law.</p>
-</div>
-<p><a href="index.html">Read the HaziriHub Privacy Policy</a></p>
-</article>
-</main>
-</body>
-</html>
+<div class="contact"><p>After we verify the request, we will delete your account and attendance data from Firebase within 30 days. Records that must be kept for legal, tax or financial reasons may be retained for the period required by law.</p></div>
+<p><a href="index.html">← Read the HaziriHub Privacy Policy</a></p>
+</section></main><footer>© HaziriHub · Developed by Himanshu Kumawat</footer></div></body></html>
